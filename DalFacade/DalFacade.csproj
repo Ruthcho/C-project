@@ -13,4 +13,11 @@
 
   </PropertyGroup>
 
+  <ItemGroup>
+    <None Include="..\xml\dal-config.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <Link>dal-config.xml</Link>
+    </None>
+  </ItemGroup>
+
 </Project>

@@ -87,6 +87,7 @@ internal class QuestionImplementation : IQuestion
             DataSource.questions.Remove(question);
             DataSource.questions.Add(item);
             LogManager.WriteToLog(MethodBase.GetCurrentMethod().DeclaringType.FullName, MethodBase.GetCurrentMethod().Name, $"Question with id {item.IdQuestion} updated");
+            return;
         }
         throw new NotFoundIdException($"Question with id {item.IdQuestion} not found.");
     }

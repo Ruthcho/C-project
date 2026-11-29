@@ -119,7 +119,7 @@ Answer a52 = new Answer(13,"C is used to develop operating systems, compilers, a
 
     public static void Initialize(IDal dal)
     {
-        s_dal = dal;
+        s_dal = DalApi.Factory.Get;
         createStudent();
         createTest();
         createQuestion();

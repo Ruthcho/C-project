@@ -7,9 +7,20 @@ using System.Threading.Tasks;
 
 namespace Dal;
 
-public class DalList:IDal
+internal sealed class DalList:IDal
 {
-    public IStudent Student => new StudentImplementation();
+    private DalList()
+    {
+            
+    }
+    private static readonly DalList instance = new DalList();
+    public static DalList Instance { get { return instance; } }
+
+
+
+
+
+   public IStudent Student => new StudentImplementation();
     
     public ITest Test => new TestImplementation();
     public IQuestion Question => new QuestionImplementation();
