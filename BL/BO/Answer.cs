@@ -1,25 +1,25 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿
 
-namespace BL.BO
+namespace BL.BO;
+
+public class Answer
 {
-   public class Answer
+    public int AnswerId { get; set; }
+    public int QuestionId{ get; set; }
+    public string AnswerContent{ get; set; }
+    public bool CorrectAns{ get; set; }
+
+    public Answer(int Qid,  int AId, string content)
     {
-        public int AnswerId;
-        public int QuestionId;
-        public string AnswerContent;
-        public bool CorrectAns;
 
-        public Answer(int Qid, string content)
-        {
-            this.QuestionId = Qid;
-            this.AnswerContent = content;
-        }
+        this.QuestionId = Qid;
+        this.AnswerContent = content;
+        this.AnswerId = AId;
 
-        
-       
     }
+
+    public override string ToString() => this.ToStringProperties();
+
+
+
 }

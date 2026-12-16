@@ -11,7 +11,8 @@ internal class QuestiosstudentImplementation : IQuestionsstudent
     public int Create(Questionsstudent item)
     {
         LogManager.WriteToLog(MethodBase.GetCurrentMethod().DeclaringType.FullName, MethodBase.GetCurrentMethod().Name, "Creating new question-student association");
-        item.QuestudentId= DataSource.Config.QsId;
+        int id = DataSource.Config.QsId;
+        item = item with { QuestudentId = id };
         DataSource.questionsstudents.Add(item);
         LogManager.WriteToLog("DalList", "Create", $"QuestionStudent association created with id {item.QuestudentId}");
             return item.QuestudentId;

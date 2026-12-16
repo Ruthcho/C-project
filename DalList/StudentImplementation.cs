@@ -12,9 +12,8 @@ internal class StudentImplementation : IStudent
     {
         LogManager.WriteToLog(MethodBase.GetCurrentMethod().DeclaringType.FullName, MethodBase.GetCurrentMethod().Name, $"Creating student with id {item.Id}");
         {
-            Student student = DataSource.students.FirstOrDefault<Student>(s => s.Id == item.Id);
-
-                if (student != null)
+            item = item with { id = id };
+            if (student != null)
                 {
                     throw new AlreadyExistIdException("this id already exist");
 

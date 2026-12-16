@@ -12,7 +12,7 @@ internal class AnswerImplementation : IAnswer
     {
         LogManager.WriteToLog(MethodBase.GetCurrentMethod().DeclaringType.FullName, MethodBase.GetCurrentMethod().Name, "Creating new answer");
         int id = DataSource.Config.AnsId;
-        item.AnswerId = id;
+       item = item with { AnswerId = id };
         DataSource.answers.Add(item);
         LogManager.WriteToLog(MethodBase.GetCurrentMethod().DeclaringType.FullName, MethodBase.GetCurrentMethod().Name, $"Answer created with id {id}");
         return id;

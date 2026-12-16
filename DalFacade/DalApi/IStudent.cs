@@ -6,7 +6,7 @@ namespace DalApi
     {
         public int GetCode(int StudentId, int TestId)
         {
-            return ;
+            return 1;
 
         }
     }

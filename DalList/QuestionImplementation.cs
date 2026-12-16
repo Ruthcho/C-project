@@ -12,7 +12,7 @@ internal class QuestionImplementation : IQuestion
     {
         LogManager.WriteToLog(MethodBase.GetCurrentMethod().DeclaringType.FullName, MethodBase.GetCurrentMethod().Name,  "Creating new question");
         int id = DataSource.Config.QuesId;
-        item.IdQuestion =id;
+        item = item with { IdQuestion = id };
         DataSource.questions.Add(item);
         LogManager.WriteToLog(MethodBase.GetCurrentMethod().DeclaringType.FullName, MethodBase.GetCurrentMethod().Name, $"Question created with id {id}");
         return id;

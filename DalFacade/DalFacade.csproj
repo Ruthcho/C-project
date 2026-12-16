@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFramework>net6.0</TargetFramework>
+    <TargetFramework>net9.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <RootNamespace />
@@ -14,10 +14,18 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <Compile Include="C:\Users\User\Desktop\פרויקט\C-project\Test.cs" Link="Test.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
     <None Include="..\xml\dal-config.xml">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
       <Link>dal-config.xml</Link>
     </None>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="DO\" />
   </ItemGroup>
 
 </Project>

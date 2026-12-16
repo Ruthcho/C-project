@@ -1,14 +1,15 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿
 
-namespace BL.BO
+namespace BL.BO;
+
+public class QuestionsStudent
 {
-    public class QuestionsStudent
+    public int QuestionId { get; set; }
+    public int choosenAnswer { get; set; }
+    public QuestionsStudent(int qid, int ans)
     {
-        public int QuestionId;
-        public int choosenAnswer;
+        this.QuestionId = qid;
+        this.choosenAnswer = ans;
     }
+    public override string ToString() => this.ToStringProperties();
 }

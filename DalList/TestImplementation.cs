@@ -12,8 +12,8 @@ internal class TestImplementation : ITest
     {
         LogManager.WriteToLog(MethodBase.GetCurrentMethod().DeclaringType.FullName, MethodBase.GetCurrentMethod().Name, $"Creating test with id {item.TestId}");
         int id = DataSource.Config.TestId;
-        item.TestId = id;
-       DataSource.tests.Add(item);
+        item = item with { TestId = id };
+        DataSource.tests.Add(item);
         LogManager.WriteToLog("DalList", "Create", $"Test with id {item.TestId} created successfully");
         return id;
     }
